@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:navigationIcon="?homeAsUpIndicator" app:navigationContentDescription="Back"/>
+<com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100"/>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content"/><TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:textColor="?colorPrimary" android:textStyle="bold"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:textAppearance="?textAppearanceHeadlineSmall" android:id="@+id/question"/>
+<RadioGroup android:id="@+id/options" android:layout_width="match_parent" android:layout_height="wrap_content">
+<com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/a" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" />
+<com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/b" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" />
+<com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/c" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" />
+<com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/d" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" />
+</RadioGroup>
+<com.google.android.material.button.MaterialButton android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:minHeight="56dp" android:text="Next"/>
+</LinearLayout></ScrollView></LinearLayout>
